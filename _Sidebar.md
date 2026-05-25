@@ -1,4 +1,4 @@
-## Quatrain Core Documentation
+## Core Documentation
 
 ### Foundations
 * [core](core-Overview)

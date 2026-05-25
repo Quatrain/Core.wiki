@@ -1,8 +1,8 @@
-# Quatrain Core Documentation
+# Core Documentation
 
-![Quatrain Core Logo](assets/logo.png)
+![Core Logo](assets/logo.png)
 
-Welcome to the Quatrain Core documentation. Below is the directory of all available packages grouped by their ecosystem family.
+Welcome to the Core documentation. Below is the directory of all available packages grouped by their ecosystem family.
 
 ## Architecture Overview
 
@@ -97,6 +97,7 @@ flowchart TD
 
     subgraph Foundations_Ecosystem ["🏗️ Foundations"]
         core([⚙️ core]):::foundation
+        types([⚙️ types]):::foundation
         log([⚙️ log]):::foundation
         worker([⚙️ worker]):::foundation
         i18n([⚙️ i18n]):::foundation
@@ -122,6 +123,7 @@ _Base packages handling memory objects, logging, localization, testing, and back
 | **`i18n-en`** | English language definitions and dictionary pack. | [Overview](i18n-en-Overview) <br> [How-To](i18n-en-HowTo) |
 | **`i18n-fr`** | French language definitions and dictionary pack. | [Overview](i18n-fr-Overview) <br> [How-To](i18n-fr-HowTo) |
 | **`testing`** | Comprehensive test suite helpers and object mocking utilities. | [Overview](testing-Overview) <br> [How-To](testing-HowTo) |
+| **`types`** | Shared contracts, types, interfaces, and exceptions for Core. | [Overview](types-Overview) <br> [How-To](types-HowTo) |
 
 ## Storage, Data & Cache
 _Adapters for relational databases, NoSQL databases, distributed cache, and blob storage._
@@ -174,9 +176,9 @@ _Framework for developing RESTful APIs, HTTP controllers, and web routing gatewa
 | Package | Description | Links |
 |---------|-------------|-------|
 | **`api`** | Modern API request/response structures and standard handlers. | [Overview](api-Overview) <br> [How-To](api-HowTo) |
-| **`api-client`** | Centralized HTTP API client for consuming Quatrain services. | [Overview](api-client-Overview) <br> [How-To](api-client-HowTo) |
+| **`api-client`** | Centralized HTTP API client for consuming Core services. | [Overview](api-client-Overview) <br> [How-To](api-client-HowTo) |
 | **`api-server`** | Abstract web server controller and router engine. | [Overview](api-server-Overview) <br> [How-To](api-server-HowTo) |
-| **`api-server-express`** | Express.js adapter for Quatrain API servers. | [Overview](api-server-express-Overview) <br> [How-To](api-server-express-HowTo) |
+| **`api-server-express`** | Express.js adapter for Core API servers. | [Overview](api-server-express-Overview) <br> [How-To](api-server-express-HowTo) |
 | **`gateway-upstream-express`** | Express middleware routing to upstream service instances. | [Overview](gateway-upstream-express-Overview) <br> [How-To](gateway-upstream-express-HowTo) |
 | **`backend-restapi`** | REST API-backed data persistence adapter. | [Overview](backend-restapi-Overview) <br> [How-To](backend-restapi-HowTo) |
 | **`backend-restapi-recipes`** | Reusable pre-packaged backend endpoints and logic recipes. | [Overview](backend-restapi-recipes-Overview) <br> [How-To](backend-restapi-recipes-HowTo) |
@@ -187,7 +189,7 @@ _Natural language processing interface supporting generative AI models and embed
 | Package | Description | Links |
 |---------|-------------|-------|
 | **`ai`** | Unified AI abstraction for text generation, embeddings, and chat. | [Overview](ai-Overview) <br> [How-To](ai-HowTo) |
-| **`ai-gemini`** | Google Gemini adapter for the Quatrain AI system. | [Overview](ai-gemini-Overview) <br> [How-To](ai-gemini-HowTo) |
+| **`ai-gemini`** | Google Gemini adapter for the Core AI system. | [Overview](ai-gemini-Overview) <br> [How-To](ai-gemini-HowTo) |
 
 ## Developer Tools & Studio
 _Toolkits for local command line execution, live modeling environments, and GitHub automation._
