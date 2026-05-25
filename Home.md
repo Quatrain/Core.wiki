@@ -207,8 +207,4 @@ _Reusable component architectures, dynamic validation layouts, and React list co
 
 | Package | Description | Links |
 |---------|-------------|-------|
-| **`ui`** | Shared visual tokens and user interface abstractions. | [Overview](ui-Overview) <br> [How-To](ui-HowTo) |
-| **`ui-form-react`** | React components for building and rendering dynamic forms. | [Overview](ui-form-react-Overview) <br> [How-To](ui-form-react-HowTo) |
-| **`ui-list`** | Dynamic list, grid, and data-table layout models. | [Overview](ui-list-Overview) <br> [How-To](ui-list-HowTo) |
-| **`ui-list-react`** | React components for building and rendering lists and data grids. | [Overview](ui-list-react-Overview) <br> [How-To](ui-list-react-HowTo) |
 

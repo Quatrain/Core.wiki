@@ -62,8 +62,4 @@
 * [code-github](code-github-Overview)
 
 ### User Interface (UI)
-* [ui](ui-Overview)
-* [ui-form-react](ui-form-react-Overview)
-* [ui-list](ui-list-Overview)
-* [ui-list-react](ui-list-react-Overview)
 
