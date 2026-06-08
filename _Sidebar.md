@@ -33,7 +33,6 @@
 
 ### Auth & Cloud
 * [auth](auth-Overview)
-* [auth-basic](auth-basic-Overview)
 * [auth-firebase](auth-firebase-Overview)
 * [auth-supabase](auth-supabase-Overview)
 * [auth-oidc](auth-oidc-Overview)

@@ -161,7 +161,6 @@ _Centralized identity management, authentication systems, and cloud ecosystem bo
 | Package | Description | Links |
 |---------|-------------|-------|
 | **`auth`** | Centralized identity and authentication abstraction. | [Overview](auth-Overview) <br> [How-To](auth-HowTo) |
-| **`auth-basic`** | Basic and API-key identity adapter. | [Overview](auth-basic-Overview) <br> [How-To](auth-basic-HowTo) |
 | **`auth-firebase`** | Firebase Authentication adapter. | [Overview](auth-firebase-Overview) <br> [How-To](auth-firebase-HowTo) |
 | **`auth-supabase`** | Supabase Authentication adapter. | [Overview](auth-supabase-Overview) <br> [How-To](auth-supabase-HowTo) |
 | **`auth-oidc`** | OpenID Connect (OIDC) identity provider adapter. | [Overview](auth-oidc-Overview) <br> [How-To](auth-oidc-HowTo) |
