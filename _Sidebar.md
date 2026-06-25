@@ -55,7 +55,6 @@
 
 ### Developer Tools & Studio
 * [app](app-Overview)
-* [core-cli](core-cli-Overview)
 * [studio](studio-Overview)
 * [code](code-Overview)
 * [code-github](code-github-Overview)

@@ -196,7 +196,6 @@ _Toolkits for local command line execution, live modeling environments, and GitH
 | Package | Description | Links |
 |---------|-------------|-------|
 | **`app`** | Unified application container and startup lifecycle runner. | [Overview](app-Overview) <br> [How-To](app-HowTo) |
-| **`core-cli`** | Developer command-line tool suite for project management. | [Overview](core-cli-Overview) <br> [How-To](core-cli-HowTo) |
 | **`studio`** | Local developer visual environment and modeling dashboard. | [Overview](studio-Overview) <br> [How-To](studio-HowTo) |
 | **`code`** | Dynamic code compilation and script execution engine. | [Overview](code-Overview) <br> [How-To](code-HowTo) |
 | **`code-github`** | GitHub API adapter for workspace integration. | [Overview](code-github-Overview) <br> [How-To](code-github-HowTo) |
