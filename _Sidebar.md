@@ -8,6 +8,7 @@
 * [i18n-en](i18n-en-Overview)
 * [i18n-fr](i18n-fr-Overview)
 * [testing](testing-Overview)
+* [types](types-Overview)
 
 ### Storage, Data & Cache
 * [backend](backend-Overview)
